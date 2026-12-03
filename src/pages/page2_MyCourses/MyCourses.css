@@ -1,0 +1,518 @@
+
+/* =====================================
+   My Courses Page
+===================================== */
+
+.mycourses-page {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Page Header */
+
+.mycourses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.mycourses-header h2 {
+  font-size: 25px;
+  color: var(--heading);
+  margin-bottom: 8px;
+}
+
+.page-description {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.add-course-btn {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.add-course-btn:hover {
+  background: #2865d5;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   Course Statistics
+===================================== */
+
+.courses-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.course-stat-card {
+  min-width: 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: 0.2s ease;
+}
+
+.course-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(30, 50, 80, 0.05);
+}
+
+.course-stat-icon,
+.mycourse-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.course-stat-card p {
+  font-size: 12px;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.course-stat-card h3 {
+  font-size: 24px;
+  color: var(--heading);
+}
+
+/* =====================================
+   Courses Section
+===================================== */
+
+.mycourses-section {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 23px;
+}
+
+.mycourses-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.mycourses-section-heading h3 {
+  font-size: 17px;
+  color: var(--heading);
+  margin-bottom: 7px;
+}
+
+.mycourses-section-heading p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.courses-filter {
+  padding: 10px 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--white);
+  color: var(--heading);
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.courses-filter:focus {
+  border-color: var(--primary);
+}
+
+/* =====================================
+   Courses Grid
+===================================== */
+
+.mycourses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mycourse-card {
+  min-width: 0;
+  min-height: 230px;
+  padding: 18px;
+  background: #fafbfe;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  transition: 0.2s ease;
+}
+
+.mycourse-card:hover {
+  background: #f5f8ff;
+  border-color: #cbdcff;
+  transform: translateY(-3px);
+}
+
+.mycourse-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.mycourse-info h3 {
+  font-size: 15px;
+  color: var(--heading);
+  margin-bottom: 7px;
+}
+
+.mycourse-info p {
+  font-size: 12px;
+  color: var(--text);
+}
+
+/* Status */
+
+.course-status {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 6px 9px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.in-progress {
+  background: #fff1e5;
+  color: #d58a38;
+}
+
+.completed {
+  background: #e5f8ef;
+  color: var(--green);
+}
+
+/* Progress */
+
+.mycourse-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text);
+  margin-bottom: 9px;
+}
+
+.mycourse-progress-heading span:last-child {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.mycourse-progress-track {
+  width: 100%;
+  height: 7px;
+  background: #e9edf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.mycourse-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3978ed, #79a5fa);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* Card Footer */
+
+.mycourse-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+
+.mycourse-card-footer span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.mycourse-card-footer button {
+  border: none;
+  background: transparent;
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mycourse-card-footer button:hover {
+  color: #245bc0;
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media (max-width: 1150px) {
+  .mycourses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .courses-stats {
+    gap: 12px;
+  }
+
+  .course-stat-card {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .mycourses-section {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mycourses-header {
+    align-items: flex-start;
+  }
+
+  .mycourses-header h2 {
+    font-size: 21px;
+  }
+
+  .add-course-btn {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .courses-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .course-stat-card {
+    padding: 14px;
+  }
+
+  .mycourses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mycourses-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .courses-filter {
+    width: 100%;
+  }
+}
+
+/* Modal Background */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+  padding: 20px;
+}
+
+/* Modal Box */
+.course-modal {
+  background: var(--white);
+  width: 100%;
+  max-width: 480px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+
+  animation: modalAppear 0.25s ease;
+}
+
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Modal Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.modal-header h3 {
+  color: var(--heading);
+  font-size: 22px;
+  margin-bottom: 7px;
+}
+
+.modal-header p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.modal-close {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* Form */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-form label {
+  color: var(--heading);
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.modal-form input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.modal-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+/* Buttons */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 12px 20px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-btn {
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.cancel-btn:hover {
+  background: var(--background);
+}
+
+.submit-course-btn {
+  background: var(--primary);
+  border: none;
+  color: white;
+}
+
+.submit-course-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 500px) {
+  .course-modal {
+    padding: 22px;
+  }
+}
+.error-message {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.delete-course-btn {
+  background: #fff0f0;
+  color: #e74c3c;
+  border: 1px solid #ffd6d6;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-course-btn:hover {
+  background: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.modal-form select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+  color: var(--heading);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.modal-form select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.modal-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

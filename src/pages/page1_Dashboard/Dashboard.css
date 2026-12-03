@@ -1,0 +1,535 @@
+
+/* =====================================
+   1. Global
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #3978ed;
+  --primary-light: #edf3ff;
+  --background: #f5f7fb;
+  --white: #ffffff;
+  --heading: #253247;
+  --text: #788397;
+  --muted: #9ba5b5;
+  --border: #e9edf3;
+  --green: #20b47a;
+  --orange: #e9a23b;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--heading);
+}
+
+
+/* =====================================
+   3. Main Content
+===================================== */
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.breadcrumb {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.topbar h2 {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.topbar-actions button {
+  border: 1px solid var(--border);
+  background: var(--white);
+  padding: 11px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--heading);
+  transition: 0.2s;
+}
+
+.topbar-actions button:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* =====================================
+   4. Welcome Section
+===================================== */
+
+.welcome-section {
+  background: linear-gradient(115deg, #326ce0, #6798f5);
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 25px rgba(57, 120, 237, 0.13);
+}
+
+.welcome-date {
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  opacity: 0.8;
+  margin-bottom: 14px;
+}
+
+.welcome-section h1 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.welcome-section p:last-child {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.welcome-icon {
+  font-size: 58px;
+  background: rgba(255, 255, 255, 0.13);
+  width: 100px;
+  height: 100px;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   5. Statistics Cards
+===================================== */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+  align-items: stretch;
+}
+
+.stat-card {
+  height: 170px;
+  min-width: 0;
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(30, 50, 80, 0.05);
+}
+
+.stat-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+.blue {
+  background: #eaf1ff;
+}
+
+.orange {
+  background: #fff1e5;
+}
+
+.purple {
+  background: #f1eaff;
+}
+
+.green {
+  background: #e5f8ef;
+}
+
+.stat-card p {
+  color: var(--text);
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stat-card h2 {
+  font-size: 27px;
+  margin-top: 7px;
+  color: var(--heading);
+}
+
+.stat-card span {
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =====================================
+   6. Dashboard Cards Layout
+===================================== */
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 420px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.content-card {
+  width: 100%;
+  height: 420px;
+  min-width: 0;
+  padding: 23px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Shared Card Heading */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-shrink: 0;
+}
+
+.section-heading h3 {
+  font-size: 16px;
+  margin-bottom: 7px;
+  color: var(--heading);
+}
+
+.section-heading p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.section-heading a {
+  text-decoration: none;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Shared Scrollable Lists */
+
+.tasks-list,
+.courses-list,
+.deadlines-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* =====================================
+   7. Tasks & Deadlines
+===================================== */
+
+/* Shared Item Design */
+
+.task-item,
+.deadline-item {
+  min-height: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 16px;
+  background: #fafbfe;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  transition: 0.2s ease;
+  flex-shrink: 0;
+}
+
+.task-item:hover,
+.deadline-item:hover {
+  background: #f5f8ff;
+  border-color: #cbdcff;
+  transform: translateY(-2px);
+}
+
+/* Task Information */
+
+.task-info,
+.deadline-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-info h4,
+.deadline-title {
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.task-info p,
+.deadline-course {
+  color: var(--primary);
+  font-size: 12px;
+}
+
+.task-info span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Task & Deadline Meta */
+
+.task-meta,
+.deadline-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.task-date,
+.deadline-date {
+  color: var(--text);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.task-status {
+  background: #fff1e5;
+  color: #d58a38;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* Deadline-specific text */
+
+.deadline-title,
+.deadline-course,
+.deadline-date {
+  margin: 0;
+}
+
+/* =====================================
+   8. Courses
+===================================== */
+
+.course-item {
+  min-height: 125px;
+  padding: 17px;
+  background: #fafbfe;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  transition: 0.2s ease;
+  flex-shrink: 0;
+}
+
+.course-item:hover {
+  background: #f5f8ff;
+  border-color: #cbdcff;
+}
+
+.course-info h4 {
+  color: var(--heading);
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.course-info p {
+  color: var(--text);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.course-progress {
+  width: 100%;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text);
+  font-size: 11px;
+  margin-bottom: 9px;
+}
+
+.progress-heading span:last-child {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.progress-track {
+  width: 100%;
+  height: 7px;
+  background: #e9edf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3978ed, #79a5fa);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* =====================================
+   9. Empty States
+===================================== */
+
+.empty-state {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.empty-state > span {
+  font-size: 30px;
+}
+
+.empty-state h4 {
+  font-size: 14px;
+}
+
+.empty-state p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* =====================================
+   10. Responsive
+===================================== */
+
+@media (max-width: 1150px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+ 
+
+  .welcome-section {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+
+ 
+
+  .topbar h2 {
+    font-size: 20px;
+  }
+
+  .welcome-section {
+    padding: 23px;
+  }
+
+  .welcome-section h1 {
+    font-size: 21px;
+  }
+
+  .welcome-icon {
+    display: none;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 160px;
+    gap: 10px;
+  }
+
+  .stat-card {
+    height: 100%;
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 23px;
+  }
+
+  .content-card {
+    height: 380px;
+    padding: 17px;
+  }
+
+  .dashboard-content {
+    grid-auto-rows: 380px;
+  }
+
+  .task-item,
+  .deadline-item {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .task-info h4,
+  .deadline-title {
+    font-size: 13px;
+  }
+}

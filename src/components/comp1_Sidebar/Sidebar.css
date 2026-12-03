@@ -1,0 +1,114 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 255px;
+  height: 100vh;
+  background: var(--white);
+  padding: 30px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border);
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--heading);
+  margin-bottom: 55px;
+  padding: 0 10px;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.menu-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.3px;
+  margin: 0 10px 15px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text);
+  padding: 14px 13px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.nav-link span {
+  width: 22px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.nav-link.active {
+  border-left: 3px solid var(--primary);
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 20px 5px 5px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.student-avatar {
+  background: var(--primary-light);
+  color: var(--primary);
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.sidebar-bottom h4 {
+  font-size: 13px;
+  color: var(--heading);
+}
+
+.sidebar-bottom p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 210px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+}

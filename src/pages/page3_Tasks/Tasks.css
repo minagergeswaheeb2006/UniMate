@@ -1,0 +1,288 @@
+
+.tasks-page {
+  width: 100%;
+}
+
+/* Header */
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.tasks-header h2 {
+  color: var(--heading);
+  font-size: 26px;
+  margin: 8px 0;
+}
+
+.tasks-courses {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Course Card */
+
+.tasks-course-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.tasks-course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tasks-course-header h3 {
+  color: var(--heading);
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.tasks-course-header p {
+  color: var(--text);
+  font-size: 13px;
+  margin: 0;
+}
+
+.tasks-course-progress {
+  color: var(--primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Progress */
+
+.tasks-progress-track {
+  width: 100%;
+  height: 7px;
+  background: var(--primary-light);
+  border-radius: 10px;
+  margin: 20px 0 25px;
+  overflow: hidden;
+}
+
+.tasks-progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: inherit;
+}
+
+/* Assessments */
+
+.assessments-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.assessments-heading h4 {
+  color: var(--heading);
+  font-size: 15px;
+  margin: 0;
+}
+
+.assessments-heading span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.assessments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assessment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.assessment-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--heading);
+  font-size: 14px;
+}
+
+.assessment-info input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+.assessment-item.completed .assessment-info span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.assessment-marks {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Add Assessment Button */
+
+.add-assessment-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 16px;
+  background: var(--primary-light);
+  color: var(--primary);
+  border: 1px dashed var(--primary);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-assessment-btn:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+/* Modal Overlay */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Assessment Modal */
+
+.assessment-modal {
+  width: 450px;
+  max-width: 90%;
+  background: var(--white);
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Modal Header */
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.modal-header h3 {
+  color: var(--heading);
+  font-size: 20px;
+  margin: 0 0 7px;
+}
+
+.modal-header p {
+  color: var(--text);
+  font-size: 13px;
+  margin: 0;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+/* Modal Form */
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-form label {
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.modal-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.modal-form input:focus {
+  border-color: var(--primary);
+}
+
+/* Modal Actions */
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.cancel-btn,
+.submit-course-btn {
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: var(--white);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.submit-course-btn {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+}
+.delete-assessment-btn {
+  padding: 7px 12px;
+  background: #fff1f2;
+  color: #e11d48;
+  border: 1px solid #fecdd3;
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.delete-assessment-btn:hover {
+  background: #e11d48;
+  color: white;
+  border-color: #e11d48;
+}
